@@ -66,7 +66,7 @@ const featuresFree = `
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Lights Card</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Control Card</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material User Card</li>
-    <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Menu Card</li>
+    <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Menu Card (Basic)</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Media Page</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Sensor Dialog (Basic)</li>
     <li><i class="bi bi-x-circle-fill text-danger me-2"></i> Fast Updates</li>
@@ -83,6 +83,8 @@ const featuresPro = `
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Alarm Card</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Media Card</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Template Card</li>
+    <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Graph Card</li>
+    <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Menu Card (Advanced)</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Advanced Actions</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Card Mod</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Javascript Templates</li>
@@ -104,7 +106,6 @@ const featuresUltimate = `
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Popup Card</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Strategy Card (Alpha)</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Header (Beta)</li>
-    <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material Strategy Home (Alpha Preview)</li>
     <li><i class="bi bi-check-circle-fill text-success me-2"></i> Dedicated Support</li>
   `;
 
